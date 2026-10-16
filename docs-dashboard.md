@@ -30,7 +30,7 @@ Player and EchoLocal entities are not substitutes for the new MA wrapper.
 2. Open the existing **Media** view. Locate both obsolete EchoLocal cards and
    any duplicate music cards for the migrated units.
 3. Build one EchoMuse section containing a player and voice controls for each
-   Dot. The [single-Dot card example](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/examples/lovelace/echomuse-dot.yaml)
+   Dot. The [single-Dot card example](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/examples/lovelace/echomuse-dot.yaml)
    can be copied once per device after replacing every placeholder. It uses
    the Mini Media Player custom card already installed in this deployment.
 4. Add an optional link to the private controller dashboard for diagnostics
@@ -85,6 +85,15 @@ it on for this check. Its new card is configured but physical reconnection
 remains unverified. The browser required a fresh HA login, so this update's
 verification was configuration/API based rather than a rendered UI check.
 
+## Shared Russian voice controls
+
+The **Local Russian Speech** card is separate from the per-Dot player cards.
+It configures the shared Silero service: changing its voice, speed, pitch or
+pronunciation affects every pipeline selecting `silero-ru-default`. See
+[settings and voice catalog](./docs-speech-settings) and the
+[card example](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/examples/lovelace/russian-speech-settings.yaml). These are
+configuration entities, not player volume or wake-word controls.
+
 
 ---
-Source: [docs/dashboard.md](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/docs/dashboard.md) · revision `06040086c2ea`. Edit the source repository, then regenerate this wiki.
+Source: [docs/dashboard.md](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/docs/dashboard.md) · revision `630b8e92b6f9`. Edit the source repository, then regenerate this wiki.

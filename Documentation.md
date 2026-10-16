@@ -32,6 +32,7 @@ acceptance targets. Its color diagrams link back to the detailed runbooks below.
   and the limits of speech support.
 - [Energy reports](./docs-energy-assist): bounded read-only reports.
 - [Dashboard](./docs-dashboard): current voice and music entities in Lovelace.
+- [Voice settings and catalog](./docs-speech-settings): live Silero controls and all installed speakers.
 - [Voice features](./docs-voice-features): streaming speech, interruption, cues,
   announcements and timers.
 - [Bluetooth proxy](./docs-bluetooth-proxy): separate enrollment, connection slots,
@@ -53,11 +54,11 @@ acceptance targets. Its color diagrams link back to the detailed runbooks below.
   [security reporting](./SECURITY).
 - [Wiki publishing](./docs-wiki): render a reproducible snapshot from these sources.
 - [Diagram sources and measurements](./docs-assets-README).
-- [Language inventory](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/docs/languages.json): machine-readable README coverage.
+- [Language inventory](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/docs/languages.json): machine-readable README coverage.
 
 A recorded test result is evidence for that version and scenario. It is not a
 live status report or a guarantee for a different device, language or provider.
 
 
 ---
-Source: [docs/README.md](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/docs/README.md) · revision `06040086c2ea`. Edit the source repository, then regenerate this wiki.
+Source: [docs/README.md](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/docs/README.md) · revision `630b8e92b6f9`. Edit the source repository, then regenerate this wiki.

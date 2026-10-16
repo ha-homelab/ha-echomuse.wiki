@@ -9,7 +9,7 @@ No es una distribución oficial de EchoMuse ni un firmware universal para todos 
 
 [Documentación](./Documentation) · [Operación](./docs-operations) · [Compatibilidad](./docs-compatibility) · [Diagnóstico](./docs-troubleshooting) · [Wiki](https://github.com/ha-homelab/ha-echomuse/wiki)
 
-![Seis etapas desde identificar el Echo Dot hasta comprobar su respuesta de voz; etiquetas en inglés](https://raw.githubusercontent.com/ha-homelab/ha-echomuse/06040086c2ea5de48e712117cba3936bc29ab49c/docs/assets/conversion-journey.svg)
+![Seis etapas desde identificar el Echo Dot hasta comprobar su respuesta de voz; etiquetas en inglés](https://raw.githubusercontent.com/ha-homelab/ha-echomuse/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/docs/assets/conversion-journey.svg)
 
 **[Guía visual: proceso y resultado](./docs-visual-guide)** — conversión, recorrido de la voz, tiempos medidos, funciones de Bluetooth y comprobaciones. La guía y los gráficos están en inglés; las conexiones se explican en la [arquitectura](./docs-architecture).
 
@@ -43,8 +43,8 @@ para sus funciones respectivas. **No apliques las plantillas con valores de ejem
    [guía de migración](./docs-migration), incluida la restauración.
 2. Despliega el [controlador](./docs-controller) con almacenamiento persistente
    privado, TLS y credenciales individuales por dispositivo.
-3. Verifica los [artefactos fijados](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/upstream-lock.json), guarda la copia del
-   dispositivo y prepara su imagen con [build_emos.py](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/scripts/build_emos.py).
+3. Verifica los [artefactos fijados](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/upstream-lock.json), guarda la copia del
+   dispositivo y prepara su imagen con [build_emos.py](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/scripts/build_emos.py).
    No uses la copia de otro dispositivo.
 4. Realiza la instalación USB, aprueba el dispositivo en el controlador y registra
    su endpoint de voz en la integración **ESPHome** de Home Assistant.
@@ -78,7 +78,7 @@ lejano y la fiabilidad prolongada tienen límites. Consulta el
 [registro](./docs-deployment-record), la [validación de voz](./docs-russian-voice-validation)
 y las [mediciones de latencia](./docs-architecture).
 
-La voz rusa actual del registro es **Piper Irina**. Las herramientas del hogar
+La voz rusa actual del registro es **Silero Baya**. Las herramientas del hogar
 usan Ollama local, pero STT emplea FCC cloud speech: **la canalización completa no
 funciona sin servicios externos**. Cada idioma adicional necesita STT, modelo y
 TTS compatibles y su propia prueba auditiva. No envíes datos del hogar a la ruta
@@ -99,9 +99,11 @@ privados. Las instrucciones operativas detalladas se mantienen en inglés.
 - [ha-echo-show-5](https://github.com/ha-homelab/ha-echo-show-5): procedimiento separado para Echo Show.
 - [Infraestructura del repositorio](https://github.com/4alvit/terraform-github-ha-homelab): Terraform.
 
-Consulta [LICENSE](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/LICENSE). Los componentes externos conservan sus licencias;
+Consulta [LICENSE](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/LICENSE). Los componentes externos conservan sus licencias;
 no se distribuyen firmware de Amazon, binarios de versiones ni modelos de voz personales.
+
+[Ajustes de voz rusa y catálogo de voces](./docs-speech-settings): cinco voces Silero, velocidad, tono, pausas y pronunciación configurables en HA. La guía detallada está en inglés.
 
 
 ---
-Source: [README.es.md](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/README.es.md) · revision `06040086c2ea`. Edit the source repository, then regenerate this wiki.
+Source: [README.es.md](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/README.es.md) · revision `630b8e92b6f9`. Edit the source repository, then regenerate this wiki.

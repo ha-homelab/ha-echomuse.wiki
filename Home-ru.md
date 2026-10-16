@@ -9,7 +9,7 @@ EchoMuse и emOS. Это независимый проект: воспроизв
 
 [Документация](./Documentation) · [Эксплуатация](./docs-operations) · [Совместимость](./docs-compatibility) · [Устранение проблем](./docs-troubleshooting) · [Wiki](https://github.com/ha-homelab/ha-echomuse/wiki)
 
-![Шесть этапов от определения модели Echo Dot до проверки голосового ответа; подписи на английском](https://raw.githubusercontent.com/ha-homelab/ha-echomuse/06040086c2ea5de48e712117cba3936bc29ab49c/docs/assets/conversion-journey.svg)
+![Шесть этапов от определения модели Echo Dot до проверки голосового ответа; подписи на английском](https://raw.githubusercontent.com/ha-homelab/ha-echomuse/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/docs/assets/conversion-journey.svg)
 
 **[Наглядно: процесс и результат](./docs-visual-guide)** — этапы конверсии, путь голосового запроса, измеренные задержки, роли Bluetooth и проверка результата. Руководство и схемы на английском; соединения описаны в [архитектуре](./docs-architecture).
 
@@ -43,8 +43,8 @@ Music Assistant, Plex, Ollama и сервис энергии нужны толь
    [инструкцию миграции](./docs-migration), включая откат.
 2. Разверните [контроллер](./docs-controller) с приватным постоянным хранилищем,
    TLS и отдельными учётными данными каждой колонки.
-3. Проверьте [закреплённые артефакты](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/upstream-lock.json), сохраните резервную
-   копию устройства и подготовьте его образ через [build_emos.py](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/scripts/build_emos.py).
+3. Проверьте [закреплённые артефакты](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/upstream-lock.json), сохраните резервную
+   копию устройства и подготовьте его образ через [build_emos.py](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/scripts/build_emos.py).
    Копия другой колонки не подходит.
 4. Выполните USB-установку, подтвердите устройство в контроллере и добавьте его
    голосовой endpoint через интеграцию **ESPHome** в Home Assistant.
@@ -77,7 +77,7 @@ wake-модуль; перевод README не устанавливает рус�
 надёжность имеют ограничения. См. [журнал](./docs-deployment-record),
 [проверки речи](./docs-russian-voice-validation) и [измерения задержки](./docs-architecture).
 
-Текущий голос в зафиксированной конфигурации — **Piper Irina**. Управление домом
+Текущий голос в зафиксированной конфигурации — **Silero Baya**. Управление домом
 идёт через локальную Ollama, но STT использует FCC cloud speech: **весь конвейер
 не является автономным**. Другому языку нужны совместимые STT, модель, TTS и
 отдельная проверка на слух. Домашние данные нельзя отправлять в дополнительный
@@ -99,9 +99,11 @@ wake-модуль; перевод README не устанавливает рус�
 - [ha-echo-show-5](https://github.com/ha-homelab/ha-echo-show-5): отдельный путь Echo Show.
 - [Инфраструктура репозитория](https://github.com/4alvit/terraform-github-ha-homelab): Terraform.
 
-[Лицензия](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/LICENSE); сторонние компоненты сохраняют свои лицензии. Прошивки
+[Лицензия](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/LICENSE); сторонние компоненты сохраняют свои лицензии. Прошивки
 Amazon, готовые бинарники и персональные голосовые модели не распространяются.
+
+[Настройки русской озвучки и каталог голосов](./docs-speech-settings): пять голосов Silero, темп, высота, паузы и произношение настраиваются в HA. Подробное руководство на английском.
 
 
 ---
-Source: [README.ru.md](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/README.ru.md) · revision `06040086c2ea`. Edit the source repository, then regenerate this wiki.
+Source: [README.ru.md](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/README.ru.md) · revision `630b8e92b6f9`. Edit the source repository, then regenerate this wiki.

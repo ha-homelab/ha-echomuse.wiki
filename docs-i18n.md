@@ -70,7 +70,7 @@ separate catalogs; neither changes control permissions.
    language. A Russian Piper voice does not acquire English, German, Spanish or
    French pronunciation from this setting.
 4. Use the language-neutral instructions from
-   [the agent prompt example](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/examples/home-assistant-prompt.txt). Remove
+   [the agent prompt example](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/examples/home-assistant-prompt.txt). Remove
    conflicting fixed-language instructions from the agent's existing prompt;
    the home-tools API now chooses the answer language. Keep all permission,
    ambiguity and action-verification instructions.
@@ -149,6 +149,13 @@ chosen STT/TTS providers and attended results separately from README coverage.
 - [Translatable exceptions](https://developers.home-assistant.io/docs/core/integration-quality-scale/rules/exception-translations/):
   `translation_domain` and `translation_key`.
 
+## Speech-settings interface
+
+The separate `russian_speech_settings` integration provides English, Russian,
+German, Spanish and French labels for its ten configuration entities and setup
+flow. This translates the controls, not the installed speech model: the five
+Silero speakers still synthesize Russian. See the [voice catalog](./docs-speech-settings).
+
 
 ---
-Source: [docs/i18n.md](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/docs/i18n.md) · revision `06040086c2ea`. Edit the source repository, then regenerate this wiki.
+Source: [docs/i18n.md](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/docs/i18n.md) · revision `630b8e92b6f9`. Edit the source repository, then regenerate this wiki.

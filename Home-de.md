@@ -9,7 +9,7 @@ Es ist keine offizielle EchoMuse-Distribution und keine Universalfirmware für a
 
 [Dokumentation](./Documentation) · [Betrieb](./docs-operations) · [Kompatibilität](./docs-compatibility) · [Fehlersuche](./docs-troubleshooting) · [Wiki](https://github.com/ha-homelab/ha-echomuse/wiki)
 
-![Sechs Schritte von der Identifizierung des Echo Dot bis zum überprüften Sprachergebnis; englische Beschriftung](https://raw.githubusercontent.com/ha-homelab/ha-echomuse/06040086c2ea5de48e712117cba3936bc29ab49c/docs/assets/conversion-journey.svg)
+![Sechs Schritte von der Identifizierung des Echo Dot bis zum überprüften Sprachergebnis; englische Beschriftung](https://raw.githubusercontent.com/ha-homelab/ha-echomuse/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/docs/assets/conversion-journey.svg)
 
 **[Visueller Leitfaden: Ablauf und Ergebnis](./docs-visual-guide)** — Konvertierung, Sprachverarbeitung, gemessene Zeiten, Bluetooth-Rollen und Abnahmeprüfungen. Leitfaden und Grafiken sind auf Englisch; die Verbindungen erklärt die [Architektur](./docs-architecture).
 
@@ -43,8 +43,8 @@ für ihre jeweiligen Zusatzfunktionen optional. **Vorlagen mit Platzhaltern nich
    [Migrationsanleitung](./docs-migration) einschließlich Rückkehr zum alten Stand lesen.
 2. [Controller](./docs-controller) mit privatem persistentem Speicher, TLS und
    individuellen Zugangsdaten für jedes Gerät bereitstellen.
-3. [Festgelegte Artefakte](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/upstream-lock.json) prüfen, das Gerät sichern und sein
-   Image mit [build_emos.py](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/scripts/build_emos.py) vorbereiten. Keine fremde Gerätesicherung verwenden.
+3. [Festgelegte Artefakte](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/upstream-lock.json) prüfen, das Gerät sichern und sein
+   Image mit [build_emos.py](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/scripts/build_emos.py) vorbereiten. Keine fremde Gerätesicherung verwenden.
 4. USB-Installation durchführen, das Gerät im Controller freigeben und seinen
    Sprachendpunkt über **ESPHome** in Home Assistant aufnehmen.
 5. Assist-Pipeline, STT-Sprache und TTS-Stimme zuweisen. Bei Bedarf
@@ -76,7 +76,7 @@ Sprachtests aus der Nähe sind belegt; Fernfeld-Erkennung und Langzeitstabilitä
 haben Grenzen. Siehe [Protokoll](./docs-deployment-record),
 [Sprachvalidierung](./docs-russian-voice-validation) und [Latenzmessungen](./docs-architecture).
 
-Die dokumentierte aktuelle russische Stimme ist **Piper Irina**. Hauswerkzeuge
+Die dokumentierte aktuelle russische Stimme ist **Silero Baya**. Hauswerkzeuge
 laufen lokal über Ollama, STT verwendet jedoch FCC cloud speech: **die gesamte
 Pipeline ist nicht offline**. Andere Sprachen benötigen passende STT-, Modell-
 und TTS-Einstellungen und eigene Hörtests. Keine Hausdaten an die optionale
@@ -97,9 +97,11 @@ und Sicherungen bleiben privat. Detaillierte Betriebsanleitungen sind auf Englis
 - [ha-echo-show-5](https://github.com/ha-homelab/ha-echo-show-5): separater Echo-Show-Pfad.
 - [Repository-Infrastruktur](https://github.com/4alvit/terraform-github-ha-homelab): Terraform.
 
-[LICENSE](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/LICENSE) gilt für dieses Projekt; Upstream-Komponenten behalten ihre
+[LICENSE](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/LICENSE) gilt für dieses Projekt; Upstream-Komponenten behalten ihre
 Lizenzen. Keine Amazon-Firmware, Release-Binärdateien oder persönlichen Sprachmodelle werden verteilt.
+
+[Russische Spracheinstellungen und Stimmenkatalog](./docs-speech-settings): fünf Silero-Stimmen, Tempo, Tonhöhe, Pausen und Aussprache sind in HA einstellbar. Die Anleitung ist auf Englisch.
 
 
 ---
-Source: [README.de.md](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/README.de.md) · revision `06040086c2ea`. Edit the source repository, then regenerate this wiki.
+Source: [README.de.md](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/README.de.md) · revision `630b8e92b6f9`. Edit the source repository, then regenerate this wiki.

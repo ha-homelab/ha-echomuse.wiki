@@ -34,7 +34,7 @@ Operational runbooks remain canonical English sources. Translations must never
 claim that a localized guide proves microphone, STT or TTS support.
 
 When changing setup steps or a supported capability, update every affected
-README, [the language inventory](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/docs/languages.json), related runbooks and
+README, [the language inventory](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/docs/languages.json), related runbooks and
 [i18n documentation](./docs-i18n) in the same PR. Keep command names, entity IDs,
 paths and actual phrases to speak unchanged unless their behavior changes.
 Locale fallback and integration translations have separate executable tests.
@@ -54,5 +54,10 @@ Documentation changes do not authorize a firmware upgrade or modification of
 live household devices.
 
 
+## Project participation
+
+Use public GitHub issues and pull requests for questions, proposals and reproducible non-sensitive bugs. English is the shared discussion language. Read [governance](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/GOVERNANCE.md), [Code of Conduct](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/CODE_OF_CONDUCT.md) and the [roadmap](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/ROADMAP.md). All major functionality changes require automated regression coverage, including relevant negative cases, and updated interface documentation. Resolve review findings and required CI failures before normal merge. Original contributions are accepted under the repository MIT license; preserve third-party licensing and attribution.
+
+
 ---
-Source: [CONTRIBUTING.md](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/CONTRIBUTING.md) · revision `06040086c2ea`. Edit the source repository, then regenerate this wiki.
+Source: [CONTRIBUTING.md](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/CONTRIBUTING.md) · revision `630b8e92b6f9`. Edit the source repository, then regenerate this wiki.

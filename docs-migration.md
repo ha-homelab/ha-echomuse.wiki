@@ -108,7 +108,7 @@ Its SHA-256 must be:
 5c2c4e02f17bfa3c5e9a83e189b64a41025f16b8bfe43f4e6accd430621b06b8
 ```
 
-Run the repository's [offline builder](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/scripts/build_emos.py). Set these
+Run the repository's [offline builder](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/scripts/build_emos.py). Set these
 variables from the verified private inventory; `SYSTEM_PART` is the numeric
 partition belonging to the **donor boot image's system slot**, not the boot
 partition being replaced.
@@ -408,4 +408,4 @@ rely on. USB access and verified escrow remain necessary. See
 
 
 ---
-Source: [docs/migration.md](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/docs/migration.md) · revision `06040086c2ea`. Edit the source repository, then regenerate this wiki.
+Source: [docs/migration.md](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/docs/migration.md) · revision `630b8e92b6f9`. Edit the source repository, then regenerate this wiki.

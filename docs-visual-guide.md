@@ -12,7 +12,7 @@ never represents a device being online or a test having passed.
 
 ## 1. The conversion journey
 
-![Six ordered stages from hardware identification and recovery preparation through USB migration, HA enrollment and an attended listening check](https://raw.githubusercontent.com/ha-homelab/ha-echomuse/06040086c2ea5de48e712117cba3936bc29ab49c/docs/assets/conversion-journey.svg)
+![Six ordered stages from hardware identification and recovery preparation through USB migration, HA enrollment and an attended listening check](https://raw.githubusercontent.com/ha-homelab/ha-echomuse/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/docs/assets/conversion-journey.svg)
 
 1. **Identify the unit.** Read the model, installed OS and partition layout.
    The output of this step is a confirmed match to the
@@ -44,7 +44,7 @@ Use the [operations handbook](./docs-operations) for the exact service startup o
 
 ## 2. Follow one spoken request
 
-![Local wake detection, recorded FCC cloud recognition, native or local-model HA routing, local Irina synthesis and playback on the originating Dot](https://raw.githubusercontent.com/ha-homelab/ha-echomuse/06040086c2ea5de48e712117cba3936bc29ab49c/docs/assets/voice-request.svg)
+![Local wake detection, recorded FCC cloud recognition, native or local-model HA routing, local Silero synthesis and playback on the originating Dot](https://raw.githubusercontent.com/ha-homelab/ha-echomuse/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/docs/assets/voice-request.svg)
 
 The paths in this illustration are conceptual service stages. The controller
 carries the device connection; its transport is shown in the
@@ -60,7 +60,7 @@ carries the device connection; its transport is shown in the
    use the local Ollama agent and [bounded home tools](./docs-home-control).
    Entity exposure, user permissions, the control allowlist and ambiguity
    checks still apply. A broad question does not grant unrestricted control.
-4. **Synthesis:** local Irina speech through the Wyoming adapter turns complete
+4. **Synthesis:** local Silero speech through the Wyoming adapter turns complete
    sentences into audio. With compatible streaming at every stage, synthesis
    can begin before all answer text is available.
 5. **Playback:** the originating Dot fetches and plays the answer. Listen for
@@ -74,7 +74,7 @@ and stopping a Music Assistant queue are different operations. See
 
 ## 3. What the timing measurements actually show
 
-![One recorded response timeline: first MP3 payload at 20.275 seconds, intent end at 53.753 seconds, and 33.478 seconds of overlap](https://raw.githubusercontent.com/ha-homelab/ha-echomuse/06040086c2ea5de48e712117cba3936bc29ab49c/docs/assets/reply-timeline.svg)
+![One recorded response timeline: first MP3 payload at 20.275 seconds, intent end at 53.753 seconds, and 33.478 seconds of overlap](https://raw.githubusercontent.com/ha-homelab/ha-echomuse/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/docs/assets/reply-timeline.svg)
 
 This is a **graph of recorded events**, not a promised response time. In the
 October 14, 2026 six-sentence HA run, the first MP3 payload arrived at
@@ -94,7 +94,7 @@ this HA timeline. Raw aggregate values and rendering instructions are in the
 
 ## 4. Verify the result, feature by feature
 
-![Six acceptance targets for voice, home actions, statistics, music, optional Bluetooth, and reconnect/recovery; each requires a separate observable result](https://raw.githubusercontent.com/ha-homelab/ha-echomuse/06040086c2ea5de48e712117cba3936bc29ab49c/docs/assets/acceptance-targets.svg)
+![Six acceptance targets for voice, home actions, statistics, music, optional Bluetooth, and reconnect/recovery; each requires a separate observable result](https://raw.githubusercontent.com/ha-homelab/ha-echomuse/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/docs/assets/acceptance-targets.svg)
 
 These cards describe **pass conditions**, not newly completed tests:
 
@@ -127,7 +127,7 @@ failures to the first layer to inspect.
 
 ## 5. Read the Bluetooth chain correctly
 
-![A BLE transmitter, the Dot radio, a separate encrypted controller proxy endpoint, Home Assistant Bluetooth and the consuming iBeacon Tracker integration](https://raw.githubusercontent.com/ha-homelab/ha-echomuse/06040086c2ea5de48e712117cba3936bc29ab49c/docs/assets/bluetooth-roles.svg)
+![A BLE transmitter, the Dot radio, a separate encrypted controller proxy endpoint, Home Assistant Bluetooth and the consuming iBeacon Tracker integration](https://raw.githubusercontent.com/ha-homelab/ha-echomuse/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/docs/assets/bluetooth-roles.svg)
 
 A nearby transmitter broadcasts advertisements. The Dot's radio receives
 them. The controller makes them available through a separate encrypted ESPHome
@@ -152,4 +152,4 @@ Russian, German, Spanish and French points to this English technical guide.
 
 
 ---
-Source: [docs/visual-guide.md](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/docs/visual-guide.md) · revision `06040086c2ea`. Edit the source repository, then regenerate this wiki.
+Source: [docs/visual-guide.md](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/docs/visual-guide.md) · revision `630b8e92b6f9`. Edit the source repository, then regenerate this wiki.

@@ -11,7 +11,7 @@ request path and acceptance targets before you work through these steps.
 
 ## Start with the right layer
 
-![Services and trust boundaries](https://raw.githubusercontent.com/ha-homelab/ha-echomuse/06040086c2ea5de48e712117cba3936bc29ab49c/docs/assets/architecture.svg)
+![Services and trust boundaries](https://raw.githubusercontent.com/ha-homelab/ha-echomuse/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/docs/assets/architecture.svg)
 
 The Dot handles physical audio and local wake detection. The controller links it
 to HA. HA selects recognition, conversation and synthesis services; Music
@@ -35,7 +35,7 @@ data connection are different checks.
    **Wyoming Protocol** in HA, then verify actual audio generation.
 4. Under **Settings → Voice assistants**, select **Local Russian Home**, Russian,
    the local conversation agent, the intended recognition provider and
-   `tts.local_russian_speech` with `piper-ru-irina`. Keep local intent handling
+   `tts.local_russian_speech` with `silero-ru-default`. Keep local intent handling
    enabled. Read back both Assistant selectors when a device exposes two.
 5. In Music Assistant, select each current native EchoMuse player in the
    **Home Assistant MediaPlayers** provider. Use its MA queue entity for the
@@ -57,7 +57,8 @@ assume a Supervisor add-on store.
   Current support is one active wake model. The baseline is **Hey Jarvis**.
 - **Voice language and voice persona:** HA's selected Assist pipeline and the
   speech server's installed model. Changing display language or a prompt does
-  not install a Russian voice. Irina replaces the earlier Denis baseline.
+  not install a Russian voice. The current Baya service exposes five Silero
+  speakers through [live settings](./docs-speech-settings).
 - **Device control and statistics:** the local conversation integration,
   reviewed control list, HA areas/aliases and Recorder data. Say a native
   command first to isolate configuration from model latency.
@@ -73,7 +74,7 @@ measurement and device evaluation. Read [compatibility](./docs-compatibility).
 
 ## Privacy boundary
 
-Local wake detection, the local household model, local tools and local Irina
+Local wake detection, the local household model, local tools and local Silero
 synthesis do not make the entire voice path offline. The recorded pipeline
 still uses **FCC cloud speech recognition**: spoken requests leave the home for
 transcription. The separate external Nemotron route is only for general
@@ -87,7 +88,7 @@ nearby Bluetooth inventories as private diagnostic data.
 
 ## Acceptance after a change
 
-![Observable pass conditions for voice, home actions, statistics, music, Bluetooth and reconnection](https://raw.githubusercontent.com/ha-homelab/ha-echomuse/06040086c2ea5de48e712117cba3936bc29ab49c/docs/assets/acceptance-targets.svg)
+![Observable pass conditions for voice, home actions, statistics, music, Bluetooth and reconnection](https://raw.githubusercontent.com/ha-homelab/ha-echomuse/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/docs/assets/acceptance-targets.svg)
 
 These are test targets, not a live dashboard. The
 [text equivalent](./docs-visual-guide#4-verify-the-result-feature-by-feature)
@@ -136,4 +137,4 @@ configuration merely to undo one speaker setting.
 
 
 ---
-Source: [docs/operations.md](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/docs/operations.md) · revision `06040086c2ea`. Edit the source repository, then regenerate this wiki.
+Source: [docs/operations.md](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/docs/operations.md) · revision `630b8e92b6f9`. Edit the source repository, then regenerate this wiki.

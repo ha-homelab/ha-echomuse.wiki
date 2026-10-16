@@ -1,5 +1,7 @@
 # ha-echomuse
 
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/15578/badge)](https://www.bestpractices.dev/projects/15578)
+
 [English](./Home) · [Русский](./Home-ru) · [Deutsch](./Home-de) · [Español](./Home-es) · [Français](./Home-fr)
 
 Turn an existing **Echo Dot 2** into a Home Assistant voice satellite with
@@ -9,7 +11,7 @@ an official EchoMuse distribution or a replacement firmware for every Echo.
 
 [Documentation](./Documentation) · [Operations](./docs-operations) · [Compatibility](./docs-compatibility) · [Troubleshooting](./docs-troubleshooting) · [Wiki](https://github.com/ha-homelab/ha-echomuse/wiki)
 
-![Six stages from identifying the Echo Dot to an attended Home Assistant voice test](https://raw.githubusercontent.com/ha-homelab/ha-echomuse/06040086c2ea5de48e712117cba3936bc29ab49c/docs/assets/conversion-journey.svg)
+![Six stages from identifying the Echo Dot to an attended Home Assistant voice test](https://raw.githubusercontent.com/ha-homelab/ha-echomuse/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/docs/assets/conversion-journey.svg)
 
 **[Visual walkthrough: process and result](./docs-visual-guide)** — conversion stages, voice request flow, measured timing, Bluetooth roles and acceptance checks. [Service architecture](./docs-architecture) explains the connections.
 
@@ -44,9 +46,9 @@ manifests unchanged.**
    [migration runbook](./docs-migration), including rollback.
 2. Deploy the [controller](./docs-controller) with private persistent state,
    TLS and separate credentials per device.
-3. Verify the pinned [upstream artifacts](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/upstream-lock.json), preserve each
+3. Verify the pinned [upstream artifacts](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/upstream-lock.json), preserve each
    device's recovery backup, and prepare its image with
-   [build_emos.py](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/scripts/build_emos.py). Never reuse another device's backup.
+   [build_emos.py](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/scripts/build_emos.py). Never reuse another device's backup.
 4. Follow the USB installation procedure, approve the device in the controller,
    and enroll its voice endpoint in Home Assistant's **ESPHome** integration.
 5. Assign the Assist pipeline, STT and TTS language/voice. Add optional
@@ -80,7 +82,7 @@ long-term reliability have limits. See [deployment evidence](./docs-deployment-r
 [voice validation](./docs-russian-voice-validation) and the
 [measured latency chart](./docs-architecture).
 
-The current recorded Russian voice is **Piper Irina**. Local home tools use
+The current recorded Russian voice is **Silero Baya**. Local home tools use
 Ollama, but the recorded STT provider is FCC cloud speech: **the full recorded
 pipeline is not offline**. A different language needs compatible STT, model and
 TTS selections and its own listening test. Never send household data to the
@@ -101,9 +103,15 @@ models, device identities, keys, tokens and backups do not belong in commits.
 - [ha-echo-show-5](https://github.com/ha-homelab/ha-echo-show-5): the separate Echo Show path.
 - [Repository infrastructure](https://github.com/4alvit/terraform-github-ha-homelab): Terraform-managed settings.
 
-See [LICENSE](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/LICENSE). Upstream components retain their own licenses; no Amazon
+See [LICENSE](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/LICENSE). Upstream components retain their own licenses; no Amazon
 firmware, release binaries or personal voice models are redistributed here.
 
 
+For certificate-chain and key-strength enforcement while fetching pinned public artifacts, use the optional [strict TLS download profile](./docs-strict-tls).
+
+
+[Local Russian voice settings and the voice catalog](./docs-speech-settings) expose five Silero speakers, speech rate, pitch, pauses and pronunciation controls in HA.
+
+
 ---
-Source: [README.md](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/README.md) · revision `06040086c2ea`. Edit the source repository, then regenerate this wiki.
+Source: [README.md](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/README.md) · revision `630b8e92b6f9`. Edit the source repository, then regenerate this wiki.

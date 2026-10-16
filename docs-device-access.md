@@ -150,4 +150,4 @@ The later documentation refresh did not repeat the login or change live devices.
 
 
 ---
-Source: [docs/device-access.md](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/docs/device-access.md) · revision `06040086c2ea`. Edit the source repository, then regenerate this wiki.
+Source: [docs/device-access.md](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/docs/device-access.md) · revision `630b8e92b6f9`. Edit the source repository, then regenerate this wiki.

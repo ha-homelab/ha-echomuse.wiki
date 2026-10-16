@@ -1,5 +1,9 @@
 # Russian voice rollout: 2026-10-14
 
+The subsequent Silero Baya service and five-voice controls are documented in
+[Local Russian voice settings](./docs-speech-settings). The Denis/Irina results below
+remain historical measurements.
+
 This dated record distinguishes service verification from physical listening tests.
 The later [Irina cutover](./docs-home-control#female-voice-cutover--october-14-2026)
 and [streaming rollout](./docs-voice-features#deployment-checks--october-14-2026)
@@ -133,4 +137,4 @@ STT result to the TTS URL and 17.24 seconds for the entire turn. Details and lim
 
 
 ---
-Source: [docs/russian-voice-validation.md](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/docs/russian-voice-validation.md) · revision `06040086c2ea`. Edit the source repository, then regenerate this wiki.
+Source: [docs/russian-voice-validation.md](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/docs/russian-voice-validation.md) · revision `630b8e92b6f9`. Edit the source repository, then regenerate this wiki.
