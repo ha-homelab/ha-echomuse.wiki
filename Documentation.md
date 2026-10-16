@@ -6,6 +6,10 @@ Start with the task you need to complete. Detailed runbooks are maintained in
 English. The localized project READMEs cover the same scope, prerequisites,
 installation sequence, boundaries and support links.
 
+Start with the **[illustrated process and result guide](./docs-visual-guide)** for
+the conversion journey, request flow, measured response timeline and observable
+acceptance targets. Its color diagrams link back to the detailed runbooks below.
+
 ## Choose and migrate hardware
 
 - [Compatibility and decision points](./docs-compatibility): supported evidence,
@@ -49,11 +53,11 @@ installation sequence, boundaries and support links.
   [security reporting](./SECURITY).
 - [Wiki publishing](./docs-wiki): render a reproducible snapshot from these sources.
 - [Diagram sources and measurements](./docs-assets-README).
-- [Language inventory](https://github.com/ha-homelab/ha-echomuse/blob/4ed41ebfb5c42b939543fe905d981a2e2f27107d/docs/languages.json): machine-readable README coverage.
+- [Language inventory](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/docs/languages.json): machine-readable README coverage.
 
 A recorded test result is evidence for that version and scenario. It is not a
 live status report or a guarantee for a different device, language or provider.
 
 
 ---
-Source: [docs/README.md](https://github.com/ha-homelab/ha-echomuse/blob/4ed41ebfb5c42b939543fe905d981a2e2f27107d/docs/README.md) · revision `4ed41ebfb5c4`. Edit the source repository, then regenerate this wiki.
+Source: [docs/README.md](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/docs/README.md) · revision `06040086c2ea`. Edit the source repository, then regenerate this wiki.

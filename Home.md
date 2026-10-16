@@ -9,7 +9,9 @@ an official EchoMuse distribution or a replacement firmware for every Echo.
 
 [Documentation](./Documentation) · [Operations](./docs-operations) · [Compatibility](./docs-compatibility) · [Troubleshooting](./docs-troubleshooting) · [Wiki](https://github.com/ha-homelab/ha-echomuse/wiki)
 
-![Voice, music and Bluetooth paths between the Echo Dot, EchoMuse Controller and Home Assistant](https://raw.githubusercontent.com/ha-homelab/ha-echomuse/4ed41ebfb5c42b939543fe905d981a2e2f27107d/docs/assets/architecture.svg)
+![Six stages from identifying the Echo Dot to an attended Home Assistant voice test](https://raw.githubusercontent.com/ha-homelab/ha-echomuse/06040086c2ea5de48e712117cba3936bc29ab49c/docs/assets/conversion-journey.svg)
+
+**[Visual walkthrough: process and result](./docs-visual-guide)** — conversion stages, voice request flow, measured timing, Bluetooth roles and acceptance checks. [Service architecture](./docs-architecture) explains the connections.
 
 ## What you get
 
@@ -42,9 +44,9 @@ manifests unchanged.**
    [migration runbook](./docs-migration), including rollback.
 2. Deploy the [controller](./docs-controller) with private persistent state,
    TLS and separate credentials per device.
-3. Verify the pinned [upstream artifacts](https://github.com/ha-homelab/ha-echomuse/blob/4ed41ebfb5c42b939543fe905d981a2e2f27107d/upstream-lock.json), preserve each
+3. Verify the pinned [upstream artifacts](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/upstream-lock.json), preserve each
    device's recovery backup, and prepare its image with
-   [build_emos.py](https://github.com/ha-homelab/ha-echomuse/blob/4ed41ebfb5c42b939543fe905d981a2e2f27107d/scripts/build_emos.py). Never reuse another device's backup.
+   [build_emos.py](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/scripts/build_emos.py). Never reuse another device's backup.
 4. Follow the USB installation procedure, approve the device in the controller,
    and enroll its voice endpoint in Home Assistant's **ESPHome** integration.
 5. Assign the Assist pipeline, STT and TTS language/voice. Add optional
@@ -99,9 +101,9 @@ models, device identities, keys, tokens and backups do not belong in commits.
 - [ha-echo-show-5](https://github.com/ha-homelab/ha-echo-show-5): the separate Echo Show path.
 - [Repository infrastructure](https://github.com/4alvit/terraform-github-ha-homelab): Terraform-managed settings.
 
-See [LICENSE](https://github.com/ha-homelab/ha-echomuse/blob/4ed41ebfb5c42b939543fe905d981a2e2f27107d/LICENSE). Upstream components retain their own licenses; no Amazon
+See [LICENSE](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/LICENSE). Upstream components retain their own licenses; no Amazon
 firmware, release binaries or personal voice models are redistributed here.
 
 
 ---
-Source: [README.md](https://github.com/ha-homelab/ha-echomuse/blob/4ed41ebfb5c42b939543fe905d981a2e2f27107d/README.md) · revision `4ed41ebfb5c4`. Edit the source repository, then regenerate this wiki.
+Source: [README.md](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/README.md) · revision `06040086c2ea`. Edit the source repository, then regenerate this wiki.

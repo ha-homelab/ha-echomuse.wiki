@@ -9,7 +9,9 @@ No es una distribución oficial de EchoMuse ni un firmware universal para todos 
 
 [Documentación](./Documentation) · [Operación](./docs-operations) · [Compatibilidad](./docs-compatibility) · [Diagnóstico](./docs-troubleshooting) · [Wiki](https://github.com/ha-homelab/ha-echomuse/wiki)
 
-![Rutas de voz, música y Bluetooth entre Echo Dot, controlador y Home Assistant; etiquetas en inglés](https://raw.githubusercontent.com/ha-homelab/ha-echomuse/4ed41ebfb5c42b939543fe905d981a2e2f27107d/docs/assets/architecture.svg)
+![Seis etapas desde identificar el Echo Dot hasta comprobar su respuesta de voz; etiquetas en inglés](https://raw.githubusercontent.com/ha-homelab/ha-echomuse/06040086c2ea5de48e712117cba3936bc29ab49c/docs/assets/conversion-journey.svg)
+
+**[Guía visual: proceso y resultado](./docs-visual-guide)** — conversión, recorrido de la voz, tiempos medidos, funciones de Bluetooth y comprobaciones. La guía y los gráficos están en inglés; las conexiones se explican en la [arquitectura](./docs-architecture).
 
 ## Funciones
 
@@ -41,8 +43,8 @@ para sus funciones respectivas. **No apliques las plantillas con valores de ejem
    [guía de migración](./docs-migration), incluida la restauración.
 2. Despliega el [controlador](./docs-controller) con almacenamiento persistente
    privado, TLS y credenciales individuales por dispositivo.
-3. Verifica los [artefactos fijados](https://github.com/ha-homelab/ha-echomuse/blob/4ed41ebfb5c42b939543fe905d981a2e2f27107d/upstream-lock.json), guarda la copia del
-   dispositivo y prepara su imagen con [build_emos.py](https://github.com/ha-homelab/ha-echomuse/blob/4ed41ebfb5c42b939543fe905d981a2e2f27107d/scripts/build_emos.py).
+3. Verifica los [artefactos fijados](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/upstream-lock.json), guarda la copia del
+   dispositivo y prepara su imagen con [build_emos.py](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/scripts/build_emos.py).
    No uses la copia de otro dispositivo.
 4. Realiza la instalación USB, aprueba el dispositivo en el controlador y registra
    su endpoint de voz en la integración **ESPHome** de Home Assistant.
@@ -97,9 +99,9 @@ privados. Las instrucciones operativas detalladas se mantienen en inglés.
 - [ha-echo-show-5](https://github.com/ha-homelab/ha-echo-show-5): procedimiento separado para Echo Show.
 - [Infraestructura del repositorio](https://github.com/4alvit/terraform-github-ha-homelab): Terraform.
 
-Consulta [LICENSE](https://github.com/ha-homelab/ha-echomuse/blob/4ed41ebfb5c42b939543fe905d981a2e2f27107d/LICENSE). Los componentes externos conservan sus licencias;
+Consulta [LICENSE](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/LICENSE). Los componentes externos conservan sus licencias;
 no se distribuyen firmware de Amazon, binarios de versiones ni modelos de voz personales.
 
 
 ---
-Source: [README.es.md](https://github.com/ha-homelab/ha-echomuse/blob/4ed41ebfb5c42b939543fe905d981a2e2f27107d/README.es.md) · revision `4ed41ebfb5c4`. Edit the source repository, then regenerate this wiki.
+Source: [README.es.md](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/README.es.md) · revision `06040086c2ea`. Edit the source repository, then regenerate this wiki.

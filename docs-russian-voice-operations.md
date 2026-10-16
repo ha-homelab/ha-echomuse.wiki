@@ -108,4 +108,4 @@ The [evaluation record](./docs-russian-voice-roadmap) distinguishes these measur
 
 
 ---
-Source: [docs/russian-voice-operations.md](https://github.com/ha-homelab/ha-echomuse/blob/4ed41ebfb5c42b939543fe905d981a2e2f27107d/docs/russian-voice-operations.md) · revision `4ed41ebfb5c4`. Edit the source repository, then regenerate this wiki.
+Source: [docs/russian-voice-operations.md](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/docs/russian-voice-operations.md) · revision `06040086c2ea`. Edit the source repository, then regenerate this wiki.

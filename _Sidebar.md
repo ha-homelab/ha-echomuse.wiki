@@ -27,5 +27,6 @@
 - [docs-russian-voice-roadmap](./docs-russian-voice-roadmap)
 - [docs-russian-voice-validation](./docs-russian-voice-validation)
 - [docs-troubleshooting](./docs-troubleshooting)
+- [docs-visual-guide](./docs-visual-guide)
 - [docs-voice-features](./docs-voice-features)
 - [docs-wiki](./docs-wiki)

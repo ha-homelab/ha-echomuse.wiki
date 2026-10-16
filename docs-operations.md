@@ -6,9 +6,12 @@ runbooks. The recorded baseline is **emOS 0.10, EchoMuse firmware 2.18.0 and
 Controller 2.26.0**. It is a deployment record, not a claim that these are the
 latest upstream releases or that both devices are online now.
 
+The [visual process and result guide](./docs-visual-guide) shows the full journey,
+request path and acceptance targets before you work through these steps.
+
 ## Start with the right layer
 
-![Services and trust boundaries](https://raw.githubusercontent.com/ha-homelab/ha-echomuse/4ed41ebfb5c42b939543fe905d981a2e2f27107d/docs/assets/architecture.svg)
+![Services and trust boundaries](https://raw.githubusercontent.com/ha-homelab/ha-echomuse/06040086c2ea5de48e712117cba3936bc29ab49c/docs/assets/architecture.svg)
 
 The Dot handles physical audio and local wake detection. The controller links it
 to HA. HA selects recognition, conversation and synthesis services; Music
@@ -84,6 +87,12 @@ nearby Bluetooth inventories as private diagnostic data.
 
 ## Acceptance after a change
 
+![Observable pass conditions for voice, home actions, statistics, music, Bluetooth and reconnection](https://raw.githubusercontent.com/ha-homelab/ha-echomuse/06040086c2ea5de48e712117cba3936bc29ab49c/docs/assets/acceptance-targets.svg)
+
+These are test targets, not a live dashboard. The
+[text equivalent](./docs-visual-guide#4-verify-the-result-feature-by-feature)
+explains what to observe in each area.
+
 Record the version, time, changed layer and rollback before testing. Test one
 Dot, then repeat on the other; saved settings on an offline Dot are pending.
 
@@ -127,4 +136,4 @@ configuration merely to undo one speaker setting.
 
 
 ---
-Source: [docs/operations.md](https://github.com/ha-homelab/ha-echomuse/blob/4ed41ebfb5c42b939543fe905d981a2e2f27107d/docs/operations.md) · revision `4ed41ebfb5c4`. Edit the source repository, then regenerate this wiki.
+Source: [docs/operations.md](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/docs/operations.md) · revision `06040086c2ea`. Edit the source repository, then regenerate this wiki.

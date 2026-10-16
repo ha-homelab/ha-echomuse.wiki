@@ -34,7 +34,7 @@ Operational runbooks remain canonical English sources. Translations must never
 claim that a localized guide proves microphone, STT or TTS support.
 
 When changing setup steps or a supported capability, update every affected
-README, [the language inventory](https://github.com/ha-homelab/ha-echomuse/blob/4ed41ebfb5c42b939543fe905d981a2e2f27107d/docs/languages.json), related runbooks and
+README, [the language inventory](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/docs/languages.json), related runbooks and
 [i18n documentation](./docs-i18n) in the same PR. Keep command names, entity IDs,
 paths and actual phrases to speak unchanged unless their behavior changes.
 Locale fallback and integration translations have separate executable tests.
@@ -55,4 +55,4 @@ live household devices.
 
 
 ---
-Source: [CONTRIBUTING.md](https://github.com/ha-homelab/ha-echomuse/blob/4ed41ebfb5c42b939543fe905d981a2e2f27107d/CONTRIBUTING.md) · revision `4ed41ebfb5c4`. Edit the source repository, then regenerate this wiki.
+Source: [CONTRIBUTING.md](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/CONTRIBUTING.md) · revision `06040086c2ea`. Edit the source repository, then regenerate this wiki.

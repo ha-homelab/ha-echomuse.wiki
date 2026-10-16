@@ -4,7 +4,7 @@ Compatibility is a combination of **model, unlock state, kernel architecture,
 partition layout and software version**. The model label alone does not prove
 that a particular installation command is safe.
 
-![Migration decision path from hardware identification through verified recovery, emOS build, enrollment and attended acceptance](https://raw.githubusercontent.com/ha-homelab/ha-echomuse/4ed41ebfb5c42b939543fe905d981a2e2f27107d/docs/assets/migration.svg)
+![Migration decision path from hardware identification through verified recovery, emOS build, enrollment and attended acceptance](https://raw.githubusercontent.com/ha-homelab/ha-echomuse/06040086c2ea5de48e712117cba3936bc29ab49c/docs/assets/migration.svg)
 
 ## Hardware scope
 
@@ -79,4 +79,4 @@ until its configuration, protocol and acoustic checks have passed.
 
 
 ---
-Source: [docs/compatibility.md](https://github.com/ha-homelab/ha-echomuse/blob/4ed41ebfb5c42b939543fe905d981a2e2f27107d/docs/compatibility.md) · revision `4ed41ebfb5c4`. Edit the source repository, then regenerate this wiki.
+Source: [docs/compatibility.md](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/docs/compatibility.md) · revision `06040086c2ea`. Edit the source repository, then regenerate this wiki.

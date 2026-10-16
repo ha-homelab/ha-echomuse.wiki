@@ -30,7 +30,7 @@ Player and EchoLocal entities are not substitutes for the new MA wrapper.
 2. Open the existing **Media** view. Locate both obsolete EchoLocal cards and
    any duplicate music cards for the migrated units.
 3. Build one EchoMuse section containing a player and voice controls for each
-   Dot. The [single-Dot card example](https://github.com/ha-homelab/ha-echomuse/blob/4ed41ebfb5c42b939543fe905d981a2e2f27107d/examples/lovelace/echomuse-dot.yaml)
+   Dot. The [single-Dot card example](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/examples/lovelace/echomuse-dot.yaml)
    can be copied once per device after replacing every placeholder. It uses
    the Mini Media Player custom card already installed in this deployment.
 4. Add an optional link to the private controller dashboard for diagnostics
@@ -87,4 +87,4 @@ verification was configuration/API based rather than a rendered UI check.
 
 
 ---
-Source: [docs/dashboard.md](https://github.com/ha-homelab/ha-echomuse/blob/4ed41ebfb5c42b939543fe905d981a2e2f27107d/docs/dashboard.md) · revision `4ed41ebfb5c4`. Edit the source repository, then regenerate this wiki.
+Source: [docs/dashboard.md](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/docs/dashboard.md) · revision `06040086c2ea`. Edit the source repository, then regenerate this wiki.

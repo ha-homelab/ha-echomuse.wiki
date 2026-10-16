@@ -70,7 +70,7 @@ separate catalogs; neither changes control permissions.
    language. A Russian Piper voice does not acquire English, German, Spanish or
    French pronunciation from this setting.
 4. Use the language-neutral instructions from
-   [the agent prompt example](https://github.com/ha-homelab/ha-echomuse/blob/4ed41ebfb5c42b939543fe905d981a2e2f27107d/examples/home-assistant-prompt.txt). Remove
+   [the agent prompt example](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/examples/home-assistant-prompt.txt). Remove
    conflicting fixed-language instructions from the agent's existing prompt;
    the home-tools API now chooses the answer language. Keep all permission,
    ambiguity and action-verification instructions.
@@ -151,4 +151,4 @@ chosen STT/TTS providers and attended results separately from README coverage.
 
 
 ---
-Source: [docs/i18n.md](https://github.com/ha-homelab/ha-echomuse/blob/4ed41ebfb5c42b939543fe905d981a2e2f27107d/docs/i18n.md) · revision `4ed41ebfb5c4`. Edit the source repository, then regenerate this wiki.
+Source: [docs/i18n.md](https://github.com/ha-homelab/ha-echomuse/blob/06040086c2ea5de48e712117cba3936bc29ab49c/docs/i18n.md) · revision `06040086c2ea`. Edit the source repository, then regenerate this wiki.
