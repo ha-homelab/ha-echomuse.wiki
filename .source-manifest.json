@@ -1,6 +1,35 @@
 {
-  "bootstrap": "GitHub default page created during this publication",
+  "source_ref": "4ed41ebfb5c42b939543fe905d981a2e2f27107d",
   "files": {
-    "Home.md": "2e5f07372fa559c57506bbc1a0f2f08ef61119f874600c7e1090f4932a0ff15a"
+    "CONTRIBUTING.md": "1a026289fc86dbc471cdf0b015f81650f60be67dccae752b986b178f27b16e9a",
+    "Documentation.md": "ffd7528e4ec889425b7e88bb31e869f8e19b5a5b53e220faba705c6027cef73d",
+    "Home-de.md": "126e50b4e7441dc59777afc270078bf59472684ebaa0066b4f4291428bbb5490",
+    "Home-es.md": "ed28f11b2c1ced0746b332ee0529361f81b31c6e5a2e1d873ff1e044fc40831d",
+    "Home-fr.md": "63c142a35430cd81e76d541d9d483a3daca7d7448befa7d5a8d4c61b9606ff04",
+    "Home-ru.md": "08008774f953c0c3020b88fb16ba1fa10fdaebc373e52b0f7bc8e2a09199abb0",
+    "Home.md": "2d2c079cbd78009186aa20748f253f0138c549de869fbcf5e6d29cdae48f75fe",
+    "SECURITY.md": "c4787e86e28b348b8716201f93dc6860ed72e8b337f0a0c645ed9585690c025f",
+    "_Sidebar.md": "dc258286d4f58eb4b9fc60b64fdd5a18fbf4b60e243c66616b39182780b9516c",
+    "docs-architecture.md": "c5cb367b8d87b7b3f6553526a216549a904982d1fae3a5b63b0a8fa9c76688df",
+    "docs-assets-README.md": "aacaf9a58471454e168dfdf5e004d5ffecbf22a71dbfc1c68cbbbfdb1d175c24",
+    "docs-bluetooth-proxy.md": "77ca481c2d17b732a41f8cecb0343b15bbd169caa0c0994af74a08f8087cbe6d",
+    "docs-ci.md": "09f4b79ba560b8b4eda3b627561502326d99fc84e7fd9fa92c7010e18d004ad6",
+    "docs-compatibility.md": "da0638e20889a2fa2024db48b3bcca8409bf1da98f889128253be1a7b395f20f",
+    "docs-controller.md": "af95cb23a3cc652c909d09c24215b7af49f713dbab3c3a51015a9c1444c1884b",
+    "docs-dashboard.md": "9fd072d9d7cf7d9f174272722e38a7251793a1339693d59261d9fbb51f231acb",
+    "docs-deployment-record.md": "bc7d9d426491166e84abf11f9f2e72e3eabf3eede19f560699645d0b59f42a09",
+    "docs-device-access.md": "4f67196e53ee617851dbdf4fcb54015047c2db40449a924e97f30e90ec7be454",
+    "docs-energy-assist.md": "9514c3439cc02efd857fc1d405551ad18841ab5400dca9af13036b0233da3bb6",
+    "docs-home-control.md": "964202fb0fbde7dcf761f76389e9f1f81366010d7e75bcf9aa07f3a2ba4fbe50",
+    "docs-i18n.md": "b577905e20ff561ef4565b362cf8050c2d7a174f03c3be6726e6633b9b753778",
+    "docs-migration.md": "0452d94dd80c2cd04cc8d8bb8e17aa05a8003b94c25796ccafb84de1935e9584",
+    "docs-music-troubleshooting.md": "de8a7a8db7fe752d51a88736cb7e1177b6fb91e0bb09fa9543c5bfbd6cf0983f",
+    "docs-operations.md": "030f5578d9e783a58e7f101ee0040dd50845822ca79738038fc6ccbbc893b6b9",
+    "docs-russian-voice-operations.md": "6c800b717eaed39c3045d23bf9fceac8d7fe40b614b415480272484efeb5d8c7",
+    "docs-russian-voice-roadmap.md": "ac6ace5882c9878c3333f5bda7a2a021175f4fa728153d56efb3f082af7da30a",
+    "docs-russian-voice-validation.md": "eca7f280f474a7ec7a323f84d0e3ebd0dfbe009a78f2f29e62e1cbb67ba058cc",
+    "docs-troubleshooting.md": "1a21ae9f9067c4bf7821e6dca08ae0027a5ced459afe9e6a5f94cf68781354b0",
+    "docs-voice-features.md": "2b28d5ef873d07500e30bfdd1bb21fab05ab2e07d9ccc6abcd42a2474037b57e",
+    "docs-wiki.md": "929256da4462bc455fd1dbd18050941d20a2decb0fc3c7b7b6d07ee6ae7d4fa4"
   }
 }
