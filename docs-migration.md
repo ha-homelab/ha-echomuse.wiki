@@ -108,7 +108,7 @@ Its SHA-256 must be:
 5c2c4e02f17bfa3c5e9a83e189b64a41025f16b8bfe43f4e6accd430621b06b8
 ```
 
-Run the repository's [offline builder](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/scripts/build_emos.py). Set these
+Run the repository's [offline builder](https://github.com/ha-homelab/ha-echomuse/blob/33a3135331df996b3e79cdbe86759c2ddd475f05/scripts/build_emos.py). Set these
 variables from the verified private inventory; `SYSTEM_PART` is the numeric
 partition belonging to the **donor boot image's system slot**, not the boot
 partition being replaced.
@@ -363,7 +363,9 @@ Repeat the migration in this order:
    attended button, wake and music checks when the operator is available. Mark
    firmware, HA integration and acoustic acceptance separately.
 
-The matching wake baseline is **Hey Jarvis**. The old personal microWakeWord
+The original migration wake baseline was **Hey Jarvis**. Both pilot Dots later
+received the [«Привет, Мышка» model trial](./docs-russian-wake-word); its independent
+room-distance acceptance remains pending. The old personal microWakeWord
 TFLite files cannot be copied into EchoMuse's ONNX detector. Firmware conversion
 does not establish Russian wake-word accuracy or solve speech-model errors by
 itself. See the [Russian voice operations](./docs-russian-voice-operations) for the
@@ -408,4 +410,4 @@ rely on. USB access and verified escrow remain necessary. See
 
 
 ---
-Source: [docs/migration.md](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/docs/migration.md) · revision `630b8e92b6f9`. Edit the source repository, then regenerate this wiki.
+Source: [docs/migration.md](https://github.com/ha-homelab/ha-echomuse/blob/33a3135331df996b3e79cdbe86759c2ddd475f05/docs/migration.md) · revision `33a3135331df`. Edit the source repository, then regenerate this wiki.

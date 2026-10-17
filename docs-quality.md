@@ -6,8 +6,8 @@ Failures and substantive review findings must be resolved before merge. Automate
 
 The primary maintainer personally confirmed knowledge of secure-design principles and common Python/network vulnerabilities. The maintainer also confirms no bug, enhancement or vulnerability reports outside GitHub in the preceding 12 months. These are human attestations, not test results; public issue history and current security findings must also be checked when refreshing the assessment.
 
-See [governance](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/GOVERNANCE.md), [conduct](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/CODE_OF_CONDUCT.md), [roadmap](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/ROADMAP.md) and [security policy](./SECURITY).
+See [governance](https://github.com/ha-homelab/ha-echomuse/blob/33a3135331df996b3e79cdbe86759c2ddd475f05/GOVERNANCE.md), [conduct](https://github.com/ha-homelab/ha-echomuse/blob/33a3135331df996b3e79cdbe86759c2ddd475f05/CODE_OF_CONDUCT.md), [roadmap](https://github.com/ha-homelab/ha-echomuse/blob/33a3135331df996b3e79cdbe86759c2ddd475f05/ROADMAP.md) and [security policy](./SECURITY).
 
 
 ---
-Source: [docs/quality.md](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/docs/quality.md) · revision `630b8e92b6f9`. Edit the source repository, then regenerate this wiki.
+Source: [docs/quality.md](https://github.com/ha-homelab/ha-echomuse/blob/33a3135331df996b3e79cdbe86759c2ddd475f05/docs/quality.md) · revision `33a3135331df`. Edit the source repository, then regenerate this wiki.

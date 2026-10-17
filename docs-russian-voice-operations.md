@@ -1,9 +1,5 @@
 # Operate the Russian voice pipeline
 
-For the current Silero Baya service, all five installed voices and live HA
-controls, follow [Local Russian voice settings](./docs-speech-settings). The Piper
-procedure below remains the alternative-backend and rollback reference.
-
 This runbook connects the energy reports, general conversation and Russian
 speech services. It applies to both EchoLocal and EchoMuse Assist satellites.
 No USB connection or new Dot firmware is required for these server-side changes.
@@ -17,13 +13,12 @@ receive home state or history through a fallback.
 ## Current household baseline
 
 Both Dots were assigned **Local Russian Home** with the local household model
-and **Silero Baya**. The settings-capable service uses `silero-ru-default`
-to follow the shared [voice controls](./docs-speech-settings). Speech recognition still uses the
+and **Piper Irina medium** (`piper-ru-irina`). Speech recognition still uses the
 configured FCC cloud service, so this is not a fully offline voice pipeline.
 Keep household state, tools and statistics on the local conversation route.
 The female-voice cutover and generated-audio evidence are recorded in
 [home control](./docs-home-control#female-voice-cutover--october-14-2026). The later
-Wyoming adapter supports [sentence streaming](./docs-voice-features).
+Wyoming 0.2.0 adapter supports [sentence streaming](./docs-voice-features).
 
 For a new household setup, first deploy and validate these services, then use
 the [operations handbook](./docs-operations#service-startup-and-enrollment-order)
@@ -113,4 +108,4 @@ The [evaluation record](./docs-russian-voice-roadmap) distinguishes these measur
 
 
 ---
-Source: [docs/russian-voice-operations.md](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/docs/russian-voice-operations.md) · revision `630b8e92b6f9`. Edit the source repository, then regenerate this wiki.
+Source: [docs/russian-voice-operations.md](https://github.com/ha-homelab/ha-echomuse/blob/33a3135331df996b3e79cdbe86759c2ddd475f05/docs/russian-voice-operations.md) · revision `33a3135331df`. Edit the source repository, then regenerate this wiki.

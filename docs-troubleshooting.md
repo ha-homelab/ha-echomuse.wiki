@@ -28,8 +28,10 @@ music or BLE health as evidence that the satellite is healthy. See the
 
 ## It wakes without speech, or misses the wake phrase
 
-First check which model is actually active: the baseline is **Hey Jarvis**, not
-“Hey Jasper” or the old «Привет, Мышка». The second HA wake selector does not add
+First check which model is actually active. Both pilot Dots now select the new
+openWakeWord [«Привет, Мышка» model](./docs-russian-wake-word); Hey Jarvis is their
+earlier stock baseline. The old EchoLocal TFLite file is not compatible with
+this detector. The second HA wake selector does not add
 a simultaneous model in Controller 2.26.0. Then separate quiet-room, TV, music
 and normal-voice trials. Record intended wake attempts and false activations
 with test duration; do not call an unlabelled wake event a false positive.
@@ -111,4 +113,4 @@ logs, URLs with credentials, device inventories, tokens and household recordings
 
 
 ---
-Source: [docs/troubleshooting.md](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/docs/troubleshooting.md) · revision `630b8e92b6f9`. Edit the source repository, then regenerate this wiki.
+Source: [docs/troubleshooting.md](https://github.com/ha-homelab/ha-echomuse/blob/33a3135331df996b3e79cdbe86759c2ddd475f05/docs/troubleshooting.md) · revision `33a3135331df`. Edit the source repository, then regenerate this wiki.

@@ -93,4 +93,4 @@ speaker firmware or Google display configuration needs to be reverted.
 
 
 ---
-Source: [docs/energy-assist.md](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/docs/energy-assist.md) · revision `630b8e92b6f9`. Edit the source repository, then regenerate this wiki.
+Source: [docs/energy-assist.md](https://github.com/ha-homelab/ha-echomuse/blob/33a3135331df996b3e79cdbe86759c2ddd475f05/docs/energy-assist.md) · revision `33a3135331df`. Edit the source repository, then regenerate this wiki.

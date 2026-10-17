@@ -9,7 +9,7 @@ d’exploitation. Ce n’est ni une distribution officielle d’EchoMuse ni un m
 
 [Documentation](./Documentation) · [Exploitation](./docs-operations) · [Compatibilité](./docs-compatibility) · [Dépannage](./docs-troubleshooting) · [Wiki](https://github.com/ha-homelab/ha-echomuse/wiki)
 
-![Six étapes de l’identification du Echo Dot à la vérification de sa réponse vocale ; légendes en anglais](https://raw.githubusercontent.com/ha-homelab/ha-echomuse/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/docs/assets/conversion-journey.svg)
+![Six étapes de l’identification du Echo Dot à la vérification de sa réponse vocale ; légendes en anglais](https://raw.githubusercontent.com/ha-homelab/ha-echomuse/33a3135331df996b3e79cdbe86759c2ddd475f05/docs/assets/conversion-journey.svg)
 
 **[Guide visuel : processus et résultat](./docs-visual-guide)** — conversion, parcours vocal, durées mesurées, rôles Bluetooth et vérifications. Le guide et les graphiques sont en anglais ; les connexions sont détaillées dans l’[architecture](./docs-architecture).
 
@@ -43,8 +43,8 @@ selon les fonctions souhaitées. **N’appliquez pas les modèles de déploiemen
    [guide de migration](./docs-migration), y compris le retour arrière.
 2. Déployez le [contrôleur](./docs-controller) avec un stockage persistant privé,
    TLS et des identifiants distincts pour chaque appareil.
-3. Vérifiez les [artefacts figés](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/upstream-lock.json), sauvegardez chaque appareil
-   et préparez son image avec [build_emos.py](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/scripts/build_emos.py).
+3. Vérifiez les [artefacts figés](https://github.com/ha-homelab/ha-echomuse/blob/33a3135331df996b3e79cdbe86759c2ddd475f05/upstream-lock.json), sauvegardez chaque appareil
+   et préparez son image avec [build_emos.py](https://github.com/ha-homelab/ha-echomuse/blob/33a3135331df996b3e79cdbe86759c2ddd475f05/scripts/build_emos.py).
    Ne réutilisez jamais la sauvegarde d’un autre appareil.
 4. Effectuez l’installation USB, approuvez l’appareil dans le contrôleur puis
    inscrivez son point d’accès vocal dans l’intégration **ESPHome** de Home Assistant.
@@ -61,8 +61,10 @@ Utilisez l’interface web authentifiée du contrôleur et sa root Console pour
 l’administration : [accès et identifiants](./docs-device-access). Le projet ne
 crée pas de connexion SSH/Telnet universelle ; la récupération est traitée séparément.
 
-La phrase testée est **Hey Jarvis**. Le micrologiciel documenté expose un seul
-modèle d’activation actif ; traduire le README n’installe pas de phrase française.
+Les deux Dot pilotes utilisent désormais **«Привет, Мышка»**, entraîné localement,
+à la place de Hey Jarvis. Voir [entraînement, installation et limites des tests](./docs-russian-wake-word).
+Le micrologiciel utilise un seul modèle actif ; les poids personnels ne sont
+pas inclus dans le dépôt.
 Les [fonctions vocales](./docs-voice-features) expliquent streaming et interruption.
 Le [dépannage musical](./docs-music-troubleshooting) couvre les sources absentes,
 la mise en mémoire tampon, l’arrêt et la pause sur le lecteur d’origine.
@@ -78,7 +80,7 @@ la reconnaissance à distance et la fiabilité prolongée ont des limites. Voir 
 [journal](./docs-deployment-record), la [validation vocale](./docs-russian-voice-validation)
 et les [mesures de latence](./docs-architecture).
 
-La voix russe actuelle dans ce registre est **Silero Baya**. Les outils de la
+La voix russe actuelle dans ce registre est **Piper Irina**. Les outils de la
 maison utilisent Ollama localement, mais STT utilise FCC cloud speech : **la chaîne
 complète n’est pas hors ligne**. Toute autre langue exige des réglages STT, modèle
 et TTS compatibles et son propre test d’écoute. N’envoyez pas les données domestiques
@@ -99,11 +101,9 @@ restent privés. Les procédures détaillées sont maintenues en anglais.
 - [ha-echo-show-5](https://github.com/ha-homelab/ha-echo-show-5) : procédure distincte pour Echo Show.
 - [Infrastructure du dépôt](https://github.com/4alvit/terraform-github-ha-homelab) : Terraform.
 
-Voir [LICENSE](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/LICENSE). Les composants amont gardent leurs licences ; aucun
+Voir [LICENSE](https://github.com/ha-homelab/ha-echomuse/blob/33a3135331df996b3e79cdbe86759c2ddd475f05/LICENSE). Les composants amont gardent leurs licences ; aucun
 micrologiciel Amazon, binaire de version ou modèle vocal personnel n’est redistribué.
-
-[Réglages de voix russe et catalogue](./docs-speech-settings) : cinq voix Silero, débit, hauteur, pauses et prononciation réglables dans HA. Le guide détaillé est en anglais.
 
 
 ---
-Source: [README.fr.md](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/README.fr.md) · revision `630b8e92b6f9`. Edit the source repository, then regenerate this wiki.
+Source: [README.fr.md](https://github.com/ha-homelab/ha-echomuse/blob/33a3135331df996b3e79cdbe86759c2ddd475f05/README.fr.md) · revision `33a3135331df`. Edit the source repository, then regenerate this wiki.

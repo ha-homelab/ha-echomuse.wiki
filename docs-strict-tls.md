@@ -31,7 +31,7 @@ The native metadata implementation has been calibrated on Apple silicon with
 exact RSA2047 rejection and RSA2048 acceptance. That does not establish a full
 Intel runtime qualification, which remains pending.
 The native helper and policy are MIT
-adaptations credited in [third-party notices](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/THIRD_PARTY_NOTICES.md).
+adaptations credited in [third-party notices](https://github.com/ha-homelab/ha-echomuse/blob/33a3135331df996b3e79cdbe86759c2ddd475f05/THIRD_PARTY_NOTICES.md).
 
 Every accepted redirect remains HTTPS on the GitHub release-host allowlist and
 uses the same verified handler. There is no plaintext fallback. Standard
@@ -50,4 +50,4 @@ authentication policy remain administrator-owned.
 
 
 ---
-Source: [docs/strict-tls.md](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/docs/strict-tls.md) · revision `630b8e92b6f9`. Edit the source repository, then regenerate this wiki.
+Source: [docs/strict-tls.md](https://github.com/ha-homelab/ha-echomuse/blob/33a3135331df996b3e79cdbe86759c2ddd475f05/docs/strict-tls.md) · revision `33a3135331df`. Edit the source repository, then regenerate this wiki.

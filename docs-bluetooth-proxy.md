@@ -114,4 +114,4 @@ HA enrollment and runtime validation still require the device to reconnect.
 
 
 ---
-Source: [docs/bluetooth-proxy.md](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/docs/bluetooth-proxy.md) · revision `630b8e92b6f9`. Edit the source repository, then regenerate this wiki.
+Source: [docs/bluetooth-proxy.md](https://github.com/ha-homelab/ha-echomuse/blob/33a3135331df996b3e79cdbe86759c2ddd475f05/docs/bluetooth-proxy.md) · revision `33a3135331df`. Edit the source repository, then regenerate this wiki.
