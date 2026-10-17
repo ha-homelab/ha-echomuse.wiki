@@ -44,7 +44,7 @@ Use the [operations handbook](./docs-operations) for the exact service startup o
 
 ## 2. Follow one spoken request
 
-![Local wake detection, recorded FCC cloud recognition, native or local-model HA routing, local Irina synthesis and playback on the originating Dot](https://raw.githubusercontent.com/ha-homelab/ha-echomuse/33a3135331df996b3e79cdbe86759c2ddd475f05/docs/assets/voice-request.svg)
+![Local wake detection, recorded FCC cloud recognition, native or local-model HA routing, local Silero synthesis and playback on the originating Dot](https://raw.githubusercontent.com/wiki/ha-homelab/ha-echomuse/assets/voice-request.svg)
 
 The paths in this illustration are conceptual service stages. The controller
 carries the device connection; its transport is shown in the
@@ -60,7 +60,7 @@ carries the device connection; its transport is shown in the
    use the local Ollama agent and [bounded home tools](./docs-home-control).
    Entity exposure, user permissions, the control allowlist and ambiguity
    checks still apply. A broad question does not grant unrestricted control.
-4. **Synthesis:** local Irina speech through the Wyoming adapter turns complete
+4. **Synthesis:** local Silero speech through the Wyoming adapter turns complete
    sentences into audio. With compatible streaming at every stage, synthesis
    can begin before all answer text is available.
 5. **Playback:** the originating Dot fetches and plays the answer. Listen for
@@ -154,4 +154,4 @@ Russian, German, Spanish and French points to this English technical guide.
 
 
 ---
-Source: [docs/visual-guide.md](https://github.com/ha-homelab/ha-echomuse/blob/33a3135331df996b3e79cdbe86759c2ddd475f05/docs/visual-guide.md) · revision `33a3135331df`. Edit the source repository, then regenerate this wiki.
+Sources: [docs/visual-guide.md @ 33a3135331df](https://github.com/ha-homelab/ha-echomuse/blob/33a3135331df996b3e79cdbe86759c2ddd475f05/docs/visual-guide.md) · [docs/visual-guide.md @ 630b8e92b6f9](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/docs/visual-guide.md). Edit the source repository, then regenerate this wiki.

@@ -84,7 +84,7 @@ long-term reliability have limits. See [deployment evidence](./docs-deployment-r
 [voice validation](./docs-russian-voice-validation) and the
 [measured latency chart](./docs-architecture).
 
-The current recorded Russian voice is **Piper Irina**. Local home tools use
+The current recorded Russian voice is **Silero Baya**. Local home tools use
 Ollama, but the recorded STT provider is FCC cloud speech: **the full recorded
 pipeline is not offline**. A different language needs compatible STT, model and
 TTS selections and its own listening test. Never send household data to the
@@ -112,5 +112,8 @@ firmware, release binaries or personal voice models are redistributed here.
 For certificate-chain and key-strength enforcement while fetching pinned public artifacts, use the optional [strict TLS download profile](./docs-strict-tls).
 
 
+[Local Russian voice settings and the voice catalog](./docs-speech-settings) expose five Silero speakers, speech rate, pitch, pauses and pronunciation controls in HA.
+
+
 ---
-Source: [README.md](https://github.com/ha-homelab/ha-echomuse/blob/33a3135331df996b3e79cdbe86759c2ddd475f05/README.md) · revision `33a3135331df`. Edit the source repository, then regenerate this wiki.
+Sources: [README.md @ 33a3135331df](https://github.com/ha-homelab/ha-echomuse/blob/33a3135331df996b3e79cdbe86759c2ddd475f05/README.md) · [README.md @ 630b8e92b6f9](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/README.md). Edit the source repository, then regenerate this wiki.

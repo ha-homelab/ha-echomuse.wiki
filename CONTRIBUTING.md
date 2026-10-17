@@ -34,7 +34,7 @@ Operational runbooks remain canonical English sources. Translations must never
 claim that a localized guide proves microphone, STT or TTS support.
 
 When changing setup steps or a supported capability, update every affected
-README, [the language inventory](https://github.com/ha-homelab/ha-echomuse/blob/33a3135331df996b3e79cdbe86759c2ddd475f05/docs/languages.json), related runbooks and
+README, [the language inventory](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/docs/languages.json), related runbooks and
 [i18n documentation](./docs-i18n) in the same PR. Keep command names, entity IDs,
 paths and actual phrases to speak unchanged unless their behavior changes.
 Locale fallback and integration translations have separate executable tests.

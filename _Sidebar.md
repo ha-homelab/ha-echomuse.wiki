@@ -29,10 +29,9 @@
 - [docs-russian-voice-validation](./docs-russian-voice-validation)
 - [docs-russian-wake-word](./docs-russian-wake-word)
 - [docs-security-analysis](./docs-security-analysis)
+- [docs-speech-settings](./docs-speech-settings)
 - [docs-strict-tls](./docs-strict-tls)
 - [docs-troubleshooting](./docs-troubleshooting)
 - [docs-visual-guide](./docs-visual-guide)
 - [docs-voice-features](./docs-voice-features)
 - [docs-wiki](./docs-wiki)
-
-- [Speech settings](./docs-speech-settings)

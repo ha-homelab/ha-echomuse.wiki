@@ -1,41 +1,54 @@
 {
   "source_ref": "33a3135331df996b3e79cdbe86759c2ddd475f05",
+  "supplemental_source_refs": [
+    "630b8e92b6f9893cada1f266c78bfcc9fc5f9739",
+    "5bc84495726a876818cf28038599a58d618e10d7"
+  ],
   "files": {
-    "CONTRIBUTING.md": "50d9a19e25f4d1fd10374675dc3a1d8ed0163b0c9c3bd25bab91fead8b45e8b2",
-    "Documentation.md": "818dafc88430e01fc3ed3439584010f8594d70956d5bee47a651c6e2adef8f25",
-    "Home-de.md": "163581b25d683efac0feaedde23206f86666a6b55bc23a6199d18eff559e5260",
-    "Home-es.md": "73f6f503dcb0bbf6792adc1557e45802a1375f8814dee64a99cfb9dfeafc4950",
-    "Home-fr.md": "7bc59ee42edd27e14877064aea021cf9a7b47074e6737d99a68de0f9d089d508",
-    "Home-ru.md": "018065152baa4d0a76a9321aec268abfec6a072375320f3318fd186ca7e0d6d4",
-    "Home.md": "0eb03e678b2a7e7e0eda2a97964bdd8ecd3fce1226d7314aac9befaabff8e933",
+    "CONTRIBUTING.md": "c6b6368c9bfbd817113ac1df24ca93087df05be6c22508295eec31882f16c24b",
+    "Documentation.md": "5f3486372d994b0d7654b5147f347914d4cf48c7a15dcb0165c2a042a9c33251",
+    "Home-de.md": "9a85773076fd3200501ad394f5ebc33494049bd36187f34747c67642e88e7ee9",
+    "Home-es.md": "8d1c32ae30f52f98c8fbebdc79803ffd71a66323050de64c44ae525347dcaa88",
+    "Home-fr.md": "2318e0ca9b8fe97cf7f98e6785e1b2301584058f35d4a50869b2af0ba3f9a35f",
+    "Home-ru.md": "35e32f344565904a8028a12d6d7f7813222901d78f1a26b56939089138b08f04",
+    "Home.md": "04db2bc99e9c48669b4a14045b4fbe6cbebcbf812bdb4288899f10c046763a6a",
     "SECURITY.md": "91d0d5eaeb6b08275119bad1049897033a90529802fb4fd51e4ea29aa970805d",
-    "_Sidebar.md": "7ade36099493f57c80f3f9e3f63fba14859ccbd69c07faa9455c22c35be48fe9",
-    "docs-architecture.md": "9878d07f99f714420af4e82fb8fa6034b40e6cd36809e0348f0256c79a98ecbd",
-    "docs-assets-README.md": "128d8dbbb867171fe4247dc70c1443a4556e8fee04b3a9d59d50dcf5dd011102",
+    "_Sidebar.md": "7881468998053b098d237fc7f59ca1bf85add9d7ba1d28b5106dcd8e30c1da8f",
+    "docs-architecture.md": "68c0d48970a4e0b6b0b6b5541ba52374842da3b248879668e5c9142ec7d47cc7",
+    "docs-assets-README.md": "e2e77c194bf0a8f6bf662cb3f49253d24e1253d9c7aa186b18f9a22824f78415",
     "docs-bluetooth-proxy.md": "55bfb223a89777e28253c9d4fea5b142cadd5e38a0a962bdc905761d381854be",
     "docs-ci.md": "3dbd5f18de1c2c7cdc6ecee5ae69198eaa2c82241306b1c12515e087f8d07654",
     "docs-compatibility.md": "3e9850fa1661c969331dd8e2d21c6c73f87becdd71d3c3bb01187033a41fc93e",
     "docs-controller.md": "11fd06297255b076b1c57c1fdd1a3f55e80bfc814af6ea7f93641dde89c0b41f",
-    "docs-dashboard.md": "5fd31e9b521dd3a0d883d10dc1f4fcee70ad869255ce0aa6eeafb329002ca021",
+    "docs-dashboard.md": "def91b5d08f5f32e122a392698c0e046d657503e1947a3b8acba6eefdf47e391",
     "docs-deployment-record.md": "753dd18dc37cd70a083c112f2ecdfb22cab42fe9e1e82a583c2d2d75f957a9aa",
     "docs-device-access.md": "6ad1cf20d327ddf7403b76a44369b5d27678ff02ee2168575f5b3c3bec177ec6",
     "docs-energy-assist.md": "763baa732cbb3f97cd8e6a175e97bbda9d8629e6456c15e00aa1aefcb9dc1b84",
     "docs-home-control.md": "ee107f5293b05af6149daa549310289e1acbd8f451a804479c9ad67f493007ca",
-    "docs-i18n.md": "a94f9039dc7fe2140818f3ed22d25569a2045b27a85e0ae5d914f4a586ecb45b",
+    "docs-i18n.md": "0331f0307fd0270f72cf95be66cb2b292adeb4a4e53cc00fda651c61f70e2545",
     "docs-migration.md": "ce7dfdece9b5cfb204a6b5f3232f7a03122f2293b08935df4c3d2fc0d0c4c0d2",
     "docs-music-troubleshooting.md": "85cec836e49e7638cecdb81aee496777a23d987fc6228026b4f09c89b8411073",
-    "docs-operations.md": "0492330cdafac4fdc804d2c9d292805e43f1b8f376d9408ce7da2e02dccf990d",
+    "docs-operations.md": "484f00a2b9ea4f0c53f4893d1daa45ff36b6d61fc2f1ac23c3ffe60b2d4677ae",
     "docs-quality.md": "764ebb2429d5df05dc2ec096f6deb66b29bcc6684eccfa4146610f14ece44f35",
-    "docs-russian-voice-operations.md": "9162da68f621e799dde94c46ce89b33f02789b03ddc57d8af9b2c76da0b3742e",
+    "docs-russian-voice-operations.md": "7f0382e7656a491c4f1a08f6b68266becd70b4d8f1a96a5608eda60e68bff1aa",
     "docs-russian-voice-roadmap.md": "4bc951b9e38bbb690fdace19194c0c2ec863642f3b71a52e36a6e0030d1bc8aa",
-    "docs-russian-voice-validation.md": "4427b89197e11ef5b762d1ae7b16468ebfa0b99df1f349d5c8b2adcfe0fa76a4",
+    "docs-russian-voice-validation.md": "094e72b997078787fcb0a6e9b0b4eaac0a802c9a5b3f4913165de1c581c110d3",
     "docs-russian-wake-word.md": "3707db265bbcc9a3133015477c25aa485170911e715c479a07321261dac00afd",
     "docs-security-analysis.md": "de94808ec58e30592129138ab2ab299d9d19448fba53f6a6b00cf7218b344009",
     "docs-speech-settings.md": "51c23f978c6c1ebe8c7e020af0dcfecadaaa55f2f5a7aa8fcc724135924ba241",
     "docs-strict-tls.md": "02ceff78bad2986d6c1045aadb0ef4809ef9b54d919d7125cdfb5be0829e2e19",
     "docs-troubleshooting.md": "80b0b22b284f419758a8b2a42ba88b035a1a1103fe8ed745e882babf4da0138b",
-    "docs-visual-guide.md": "c60b43302bffebeea98e9a1dac5925053ba0e642eea8b50250e0d6d2c4279673",
-    "docs-voice-features.md": "b6feb5c3248493aa5df9390ff214a08b137faa5d722aa3edb21862392bc919a2",
+    "docs-visual-guide.md": "5392e74e3ea09960372af0d5231c8d402d5dd4579b12d0af97b6d671c8c2d479",
+    "docs-voice-features.md": "a73c00cf447a6590530d641ac634e2f2e3f5169958a0add17cfe2f74291a0cd3",
     "docs-wiki.md": "0cbb6b9fa288438fa0b6dec913c19af23fe5c253502515e8a288ac0134189103"
+  },
+  "manual_assets": {
+    "assets/voice-request.svg": {
+      "sha256": "b65773ee28b501685f7ee557a074c8ffcec1d09f5115723ee780c9c689ffcd72",
+      "source_refs": [
+        "33a3135331df996b3e79cdbe86759c2ddd475f05",
+        "630b8e92b6f9893cada1f266c78bfcc9fc5f9739"
+      ]
+    }
   }
 }

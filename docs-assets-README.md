@@ -4,7 +4,7 @@ These repo-native assets belong to the documentation and contain no household
 identifiers, captured audio or private endpoint addresses. Each SVG includes a
 title and a text description. The linked prose provides a full text equivalent.
 
-- **[architecture.svg](https://github.com/ha-homelab/ha-echomuse/blob/33a3135331df996b3e79cdbe86759c2ddd475f05/docs/assets/architecture.svg)** — hand-authored vector diagram of the
+- **[architecture.svg](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/docs/assets/architecture.svg)** — hand-authored vector diagram of the
   pinned deployment and its separate voice, music and BLE paths. Described in
   [architecture](./docs-architecture); based on the controller, Bluetooth and
   voice runbooks. The cloud recognition branch is explicit.

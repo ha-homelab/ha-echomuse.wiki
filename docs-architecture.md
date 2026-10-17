@@ -5,7 +5,7 @@ not a replacement firmware distribution and does not bundle Amazon firmware,
 private model weights or credentials. The diagram describes the pinned baseline,
 not every feature in later upstream releases.
 
-![EchoMuse architecture: device, controller, Home Assistant, voice and Bluetooth services](https://raw.githubusercontent.com/ha-homelab/ha-echomuse/33a3135331df996b3e79cdbe86759c2ddd475f05/docs/assets/architecture.svg)
+![EchoMuse architecture: device, controller, Home Assistant, voice and Bluetooth services](https://raw.githubusercontent.com/ha-homelab/ha-echomuse/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/docs/assets/architecture.svg)
 
 ## Text description of the architecture
 
@@ -23,7 +23,8 @@ No HACS EchoLocal management component is needed for this connection.
 intents handle supported commands quickly. The local Ollama conversation agent
 uses bounded home tools for discovery, state, reviewed controls and Recorder
 statistics. The IGW energy adapter supplies deterministic snapshot reports.
-Local Russian TTS uses **Piper Irina** through the Wyoming adapter. In the
+Local Russian TTS uses **Silero Baya** by default through the Wyoming adapter. The
+[settings integration](./docs-speech-settings) controls its five voices and prosody. In the
 recorded configuration, speech recognition still uses FCC's cloud service;
 the voice path is therefore not fully offline.
 
@@ -94,4 +95,4 @@ layers at once.
 
 
 ---
-Source: [docs/architecture.md](https://github.com/ha-homelab/ha-echomuse/blob/33a3135331df996b3e79cdbe86759c2ddd475f05/docs/architecture.md) · revision `33a3135331df`. Edit the source repository, then regenerate this wiki.
+Source: [docs/architecture.md](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/docs/architecture.md) · revision `630b8e92b6f9`. Edit the source repository, then regenerate this wiki.

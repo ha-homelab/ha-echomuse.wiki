@@ -79,7 +79,7 @@ Music Assistant, Plex, Ollama и сервис энергии нужны толь
 надёжность имеют ограничения. См. [журнал](./docs-deployment-record),
 [проверки речи](./docs-russian-voice-validation) и [измерения задержки](./docs-architecture).
 
-Текущий голос в зафиксированной конфигурации — **Piper Irina**. Управление домом
+Текущий голос в зафиксированной конфигурации — **Silero Baya**. Управление домом
 идёт через локальную Ollama, но STT использует FCC cloud speech: **весь конвейер
 не является автономным**. Другому языку нужны совместимые STT, модель, TTS и
 отдельная проверка на слух. Домашние данные нельзя отправлять в дополнительный
@@ -104,6 +104,8 @@ Music Assistant, Plex, Ollama и сервис энергии нужны толь
 [Лицензия](https://github.com/ha-homelab/ha-echomuse/blob/33a3135331df996b3e79cdbe86759c2ddd475f05/LICENSE); сторонние компоненты сохраняют свои лицензии. Прошивки
 Amazon, готовые бинарники и персональные голосовые модели не распространяются.
 
+[Настройки русской озвучки и каталог голосов](./docs-speech-settings): пять голосов Silero, темп, высота, паузы и произношение настраиваются в HA. Подробное руководство на английском.
+
 
 ---
-Source: [README.ru.md](https://github.com/ha-homelab/ha-echomuse/blob/33a3135331df996b3e79cdbe86759c2ddd475f05/README.ru.md) · revision `33a3135331df`. Edit the source repository, then regenerate this wiki.
+Sources: [README.ru.md @ 33a3135331df](https://github.com/ha-homelab/ha-echomuse/blob/33a3135331df996b3e79cdbe86759c2ddd475f05/README.ru.md) · [README.ru.md @ 630b8e92b6f9](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/README.ru.md). Edit the source repository, then regenerate this wiki.

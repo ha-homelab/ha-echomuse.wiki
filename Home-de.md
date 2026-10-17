@@ -77,7 +77,7 @@ Sprachtests aus der Nähe sind belegt; Fernfeld-Erkennung und Langzeitstabilitä
 haben Grenzen. Siehe [Protokoll](./docs-deployment-record),
 [Sprachvalidierung](./docs-russian-voice-validation) und [Latenzmessungen](./docs-architecture).
 
-Die dokumentierte aktuelle russische Stimme ist **Piper Irina**. Hauswerkzeuge
+Die dokumentierte aktuelle russische Stimme ist **Silero Baya**. Hauswerkzeuge
 laufen lokal über Ollama, STT verwendet jedoch FCC cloud speech: **die gesamte
 Pipeline ist nicht offline**. Andere Sprachen benötigen passende STT-, Modell-
 und TTS-Einstellungen und eigene Hörtests. Keine Hausdaten an die optionale
@@ -101,6 +101,8 @@ und Sicherungen bleiben privat. Detaillierte Betriebsanleitungen sind auf Englis
 [LICENSE](https://github.com/ha-homelab/ha-echomuse/blob/33a3135331df996b3e79cdbe86759c2ddd475f05/LICENSE) gilt für dieses Projekt; Upstream-Komponenten behalten ihre
 Lizenzen. Keine Amazon-Firmware, Release-Binärdateien oder persönlichen Sprachmodelle werden verteilt.
 
+[Russische Spracheinstellungen und Stimmenkatalog](./docs-speech-settings): fünf Silero-Stimmen, Tempo, Tonhöhe, Pausen und Aussprache sind in HA einstellbar. Die Anleitung ist auf Englisch.
+
 
 ---
-Source: [README.de.md](https://github.com/ha-homelab/ha-echomuse/blob/33a3135331df996b3e79cdbe86759c2ddd475f05/README.de.md) · revision `33a3135331df`. Edit the source repository, then regenerate this wiki.
+Sources: [README.de.md @ 33a3135331df](https://github.com/ha-homelab/ha-echomuse/blob/33a3135331df996b3e79cdbe86759c2ddd475f05/README.de.md) · [README.de.md @ 630b8e92b6f9](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/README.de.md). Edit the source repository, then regenerate this wiki.

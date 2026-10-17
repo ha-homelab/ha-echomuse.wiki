@@ -91,6 +91,15 @@ it on for this check. Its new card is configured but physical reconnection
 remains unverified. The browser required a fresh HA login, so this update's
 verification was configuration/API based rather than a rendered UI check.
 
+## Shared Russian voice controls
+
+The **Local Russian Speech** card is separate from the per-Dot player cards.
+It configures the shared Silero service: changing its voice, speed, pitch or
+pronunciation affects every pipeline selecting `silero-ru-default`. See
+[settings and voice catalog](./docs-speech-settings) and the
+[card example](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/examples/lovelace/russian-speech-settings.yaml). These are
+configuration entities, not player volume or wake-word controls.
+
 
 ---
-Source: [docs/dashboard.md](https://github.com/ha-homelab/ha-echomuse/blob/33a3135331df996b3e79cdbe86759c2ddd475f05/docs/dashboard.md) · revision `33a3135331df`. Edit the source repository, then regenerate this wiki.
+Sources: [docs/dashboard.md @ 33a3135331df](https://github.com/ha-homelab/ha-echomuse/blob/33a3135331df996b3e79cdbe86759c2ddd475f05/docs/dashboard.md) · [docs/dashboard.md @ 630b8e92b6f9](https://github.com/ha-homelab/ha-echomuse/blob/630b8e92b6f9893cada1f266c78bfcc9fc5f9739/docs/dashboard.md). Edit the source repository, then regenerate this wiki.
